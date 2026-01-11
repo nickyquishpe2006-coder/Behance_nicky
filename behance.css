@@ -1,0 +1,2668 @@
+/* Fuente encabezado */
+.inter
+ {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Fuente textos */
+
+.roboto
+{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+body
+{
+    margin: 0px;
+}
+
+.titulotext
+{
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+.encabezadofijo
+{
+    width: 100%;
+    height: auto;
+    padding-bottom: 10px;
+    background-color: rgb(255, 255, 255);
+    z-index: 2;
+    position: fixed;
+    border-bottom: 1px solid rgb(219, 219, 219);
+
+}
+
+.contencabezado
+{
+    width: 100%;
+    display: inline-block;
+    height: 45px;
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid rgb(219, 219, 219);
+    margin: 0;
+    padding-left: 18px;
+    padding-right: 18px;
+    padding-top: 10px;
+    position: relative; 
+    left: -20px;
+}
+
+.logo
+{
+    width: 40px;
+    height: auto;
+    padding-right: 10px;
+
+}
+
+.botonencabezado1
+{
+    width: auto;
+    height: 51px;
+    background-color: white;
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    position: relative; top: -15px;
+    border-bottom: 2px solid rgb(0, 0, 0);
+    cursor: pointer;
+}
+
+.botonencabezado2
+{
+    width: auto;
+    height: 51px;
+    background-color: white;
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    margin-left: 15px;
+    position: relative; top: -15px;
+    border-bottom: 1px solid rgb(219, 219, 219);
+    transition: 0.2s;
+    cursor: pointer;
+}
+.botonencabezado2:hover
+{
+    width: auto;
+    height: 51px;
+    background-color: white;
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    margin-left: 15px;
+    position: relative; top: -15px;
+    border-bottom: 2px solid rgb(0, 0, 0);
+    transition: 0.2s;
+    cursor: pointer;
+}
+
+.botonencabezado3
+{
+    width: auto;
+    height: 51px;
+    background-color: white;
+    border: none;
+    font-family: "Roboto", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    padding-left: 20px;
+    position: relative; top: -15px;
+    border-bottom: 1px solid rgb(219, 219, 219);
+    cursor: pointer;
+}
+
+.botonesflecha
+{
+    display: inline-block;
+}
+
+
+.flecha
+{
+    width: 12px;
+    position: relative; top: -17px;
+    filter: opacity(55%);
+}
+
+.pruebagrat 
+{
+    font-family: "Roboto", sans-serif;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    width: auto;
+    background: linear-gradient(to right, #4facfe, #0031d3);
+    position: relative; top: -15px;
+    margin-left: 420px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.pruebagrat:hover
+{
+    font-family: "Roboto", sans-serif;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    width: auto;
+    background: linear-gradient(to right, #118efb, #0026a3);
+    position: relative; top: -15px;
+    margin-left: 420px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.iniciarsesion
+{
+    font-family: "Roboto", sans-serif;
+    border: none;
+    border-color: #b1b1b1;
+    color: #0031d3;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    margin-left: 10px;
+    width: auto;
+    position: relative; top: -15px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.iniciarsesion:hover
+{
+    font-family: "Roboto", sans-serif;
+    border: none;
+    border-color: #b1b1b1;
+    color: #0031d3;
+    background-color: #d0d8f3;
+    border-radius: 30px;
+    font-weight: 600;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    margin-left: 10px;
+    width: auto;
+    cursor: pointer;
+    position: relative; top: -15px;
+    transition: 0.5s;
+}
+
+
+.adobe
+{
+    width: 28px;
+    height: auto;
+    position: relative; top: -6px;
+    padding-left: 10px;
+}
+
+
+/* Hamburger */
+.menucolapse 
+{
+    display: none;
+}
+
+.iconhamburger
+{
+    width: 32px;
+    cursor: pointer;
+    position: relative;
+    top: -5px;
+}
+
+details > summary 
+{
+    list-style: none;
+}
+
+
+.textham
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 15px;
+    padding: 10px;
+    color: rgb(37, 37, 37);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.textham:hover
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 18px;
+    padding: 10px;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.ham[open] 
+{
+    position: absolute;
+    top: -40px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    width: 100px;
+    border-radius: 5px;
+    box-shadow: 3px 3px 10px rgb(48, 48, 48);
+    background-color: white;
+    z-index: 1;
+    transition: 0.2s;
+}
+
+.ham[open]:hover
+{
+    position: absolute;
+    top: -42px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 10px;
+    width: 100px;
+    border-radius: 5px;
+    box-shadow: 5px 5px 10px rgb(48, 48, 48);
+    background-color: rgb(255, 255, 255);
+    z-index: 1;
+    transition: 0.2s;
+}
+
+
+/* buscador */
+
+.contbuscador
+{
+    width: 100%;
+    display: inline-block;
+    height: auto;
+    margin-top: 25px;
+    position: relative; left: -5px;
+}
+
+.botonfiltro
+{
+    width: auto;
+    height: 42px;
+    background-color: white;
+    border: 1px solid rgb(223, 223, 223);
+    border-radius: 50px;
+    padding-left: 25px;
+    padding-right: 25px;
+    margin-left: 25px;
+    position: relative; top: -4px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.botonfiltro:hover
+{
+    width: auto;
+    height: 42px;
+    background-color: rgb(223, 223, 223);;
+    border: 1px solid rgb(223, 223, 223);
+    border-radius: 50px;
+    padding-left: 25px;
+    padding-right: 25px;
+    margin-left: 25px;
+    position: relative; top: -4px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.textfiltro
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    display: inline-block;
+    position: relative; top: -4px;
+}
+.filtro
+{
+    width: 20px;
+    padding-right: 5px;
+
+}
+.buscador
+{
+    display: inline-block;
+    background-color: rgb(250, 250, 250);
+    border: 1px solid rgb(223, 223, 223);
+    outline: none;
+    width: 1010px;
+    height: 40px;
+    border-radius: 20px;
+    padding-left: 15px;
+    margin-left: 10px;
+}
+
+.textbuscador
+{
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: rgb(105, 105, 105);
+    position: relative; top: -8px;
+    display: inline-block;
+    padding-right: 530px;
+}
+
+.lupa
+{
+    width: 30px;
+    filter: brightness(35%);
+}
+
+.botonproy
+{
+    width: 90px;
+    height: 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: black;
+    border-radius: 30px;
+    background-color: white;
+    border: 1px solid rgb(223, 223, 223);
+    position: relative; top: -7px;
+    cursor: pointer;
+}
+
+
+.botonper
+{
+    width: 90px;
+    height: 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    border-radius: 30px;
+    border: 1px solid rgb(250, 250, 250);
+    background-color: rgb(250, 250, 250);
+    color: rgb(111, 111, 111);
+    position: relative; top: -7px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.botonper:hover
+{
+    width: 90px;
+    height: 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: black;
+    border-radius: 30px;
+    background-color: white;
+    border: 1px solid rgb(223, 223, 223);
+    position: relative; top: -7px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.botonmas
+{
+    width: 90px;
+    height: 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    background-color: rgb(250, 250, 250);
+    color: rgb(111, 111, 111);
+    position: relative; top: -7px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.botonmas:hover
+{
+    width: 90px;
+    height: 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    border: none;
+    background-color: rgb(250, 250, 250);
+    color: rgb(0, 0, 0);
+    position: relative; top: -7px;
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.flechamas
+{
+    width: 12px;
+    filter: opacity(55%);
+    padding-left: 10px;
+    position: relative; top: -1px;
+}
+
+.flechamas:hover
+{
+    width: 12px;
+    filter: opacity(100%);
+    padding-left: 10px;
+    position: relative; top: -1px;
+}
+
+.botonorganizar
+{
+    background-color: white;
+    border: none;
+    position: relative; top: -5px;
+    padding-left: 10px;
+    filter: opacity(70%);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.botonorganizar:hover
+{
+    background-color: white;
+    border: none;
+    position: relative; top: -5px;
+    padding-left: 10px;
+    filter: opacity(100%);
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.organizar
+{
+    width: 40px;
+}
+
+.contcategorias
+{
+    width: 100%;
+    display: inline-block;
+    
+}
+
+.Foryou
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 10px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_foryou.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.Foryou:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 10px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_foryou_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.textctg
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: white;
+    display: inline-block;
+    position: relative; top: -8px;
+    padding-right: 25px;
+}
+
+.iconosctg
+{
+    width: 35px;
+    position: relative; top: 3px;
+}
+
+.Follow
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_follow.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.Follow:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_follow_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.Lomejor
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_lomejor.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.Lomejor:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_lomejor_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.dgradico
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_dgrafico.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.dgradico:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_dgrafico_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.fotografia
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_fotografía.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.fotografia:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_fotografía_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.ilustracion
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_ilustración.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.ilustracion:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_ilustración_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+ 
+.art3d
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_3dart.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.art3d:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_3dart_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.uxui
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_UXUI.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.uxui:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_UXUI_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+}
+
+.textctg2
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: white;
+    display: inline-block;
+    position: relative; top: -3px;
+    padding-right: 25px;
+}
+
+.textctg3
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: white;
+    display: inline-block;
+    position: relative; top: -1px;
+    padding-right: 23px;
+}
+
+.iconosctg2
+{
+    width: 28px;
+    position: relative; top: 8px;
+}
+
+.iconosctg3
+{
+    width: auto;
+    position: relative; top: 8px;
+}
+
+.contimagen
+{
+    width: 285px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 5px;
+    background-color: rgb(255, 255, 255);
+    display: inline-block;
+    margin-top: 10px;
+    
+}
+
+.contimagen2
+{
+    width: 285px;
+    height: 300px;
+    overflow: hidden;
+    border-radius: 15px;
+    display: inline-block;
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+.imagen 
+{
+    width: 285px;
+    height: 230px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.foto
+{
+    width: 100%;
+    height: 100%;
+    border-radius: 5px;
+    transition: 0.5s;
+}
+
+.imagen:hover .foto
+{
+    filter: brightness(60%);
+}
+
+.iconviñeta
+{
+    width: 30px;
+    position: relative; 
+    right: -115px;
+    top: -235px;
+    opacity: 0;
+    transition: 0.3s; 
+}
+
+.imagen:hover .iconviñeta
+
+{
+    opacity: 1;
+    filter: brightness(100%); 
+}
+
+
+.conttextimagen
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    width: 285px;
+    height: 50px;
+    font-size: 15px;
+    text-align: left;
+    display: inline-block;
+}
+
+.textimagen
+{
+    width: 140px;
+    height: 40px;
+    display: inline-block;
+    position: relative; top: -10px;
+}
+
+.conticonimagen
+{
+    width: auto;
+    position: fixed;
+    display: inline-block;
+    position: relative; top: -25px;
+    margin-left: 15px;
+}
+
+.conticonimagen2
+{
+    width: auto;
+    position: fixed;
+    display: inline-block;
+    position: relative; top: -10px;
+    margin-left: 15px;
+}
+
+.autorimagen
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 12px;
+    width: 285;
+    position: relative; left: -104px;
+    position: relative; top: -22px;
+
+}
+
+.espmuerto
+{
+    width: 100%;
+    height: 205px;
+}
+
+.iconlike
+{
+    width: 23px;
+    display: inline-block;
+    filter: opacity(65%);
+}
+
+
+.iconview
+{
+    width: 21px;
+    display: inline-block;
+    position: relative; top: -23px;
+    padding-left: 10px;
+}
+
+.texticon
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 11px;  
+    position: relative; top: -30px;
+    display: inline-block; 
+}
+
+.texticon2
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 11px;  
+    position: relative; top: -30px;
+    display: inline-block; 
+}
+
+.contlogo
+{
+    width: 100%;
+    padding: 40px;
+}
+.contfooter
+{
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    margin-top: 50px;
+}
+
+.logbehanceblanco
+{
+    width: 250px;
+    margin-top: 30px;
+}
+
+.contletras
+{
+    width: 100%;
+    display: inline-block;
+
+}
+
+.contletritas
+{
+    width: 220px;
+    margin-left: 50px;
+    display: inline-block;
+
+}
+
+.titulofoot
+{
+    font-family: "Inter", sans-serif;
+    font-size: 22px;
+    font-weight: 600; 
+    color: white;
+}
+
+.textofoot
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 20px;  
+    color: white;
+}
+
+.textofoot:hover
+{
+    border-bottom: solid rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+.iconfoot
+{
+    width: 23px;
+}
+
+/* 1er punto de ruptura-pantalla mas pequeña */
+
+@media screen and (max-width:1200px) and (min-width:1100px) 
+
+{
+.pruebagrat 
+{
+    font-family: "Roboto", sans-serif;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    width: auto;
+    background: linear-gradient(to right, #4facfe, #0031d3);
+    position: relative; top: -15px;
+    margin-left: 290px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+.pruebagrat:hover
+{
+    font-family: "Roboto", sans-serif;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    width: auto;
+    background: linear-gradient(to right, #118efb, #0026a3);
+    position: relative; top: -15px;
+    margin-left: 290px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+/* buscador */
+.buscador
+{
+    display: inline-block;
+    background-color: rgb(250, 250, 250);
+    border: 1px solid rgb(223, 223, 223);
+    outline: none;
+    width: 900px;
+    height: 40px;
+    border-radius: 20px;
+    margin-left: 10px;
+}
+
+.textbuscador
+{
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: rgb(105, 105, 105);
+    position: relative; top: -8px;
+    display: inline-block;
+    padding-right: 420px;
+}
+
+
+.botonproy
+{
+    width: 90px;
+    height: 30px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: black;
+    border-radius: 30px;
+    background-color: white;
+    border: 1px solid rgb(223, 223, 223);
+    position: relative; top: -7px;
+    cursor: pointer;
+}
+
+/* categorias */
+.contcategorias
+{
+    width: 100%;
+    display: flex;
+    margin-left: 25px;
+}
+
+.Foryou
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 10px;
+    margin-top: 14px;
+    padding-left: 8px;
+    padding-right: 8px;
+    color: white;
+    background: url(recursos/Fondo_foryou.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.Foryou:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 10px;
+    margin-top: 14px;
+    padding-left: 8px;
+    padding-right: 8px;
+    color: white;
+    background: url(recursos/Fondo_foryou_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+}
+}
+
+
+
+/* 2do Punto de Ruptura-laptop */
+
+@media screen and (max-width:1099px) and (min-width:1024px) 
+{
+
+.pruebagrat 
+{
+    font-family: "Roboto", sans-serif;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    width: auto;
+    background: linear-gradient(to right, #4facfe, #0031d3);
+    position: relative; top: -15px;
+    margin-left: 180px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+
+.pruebagrat:hover
+{
+    font-family: "Roboto", sans-serif;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    width: auto;
+    background: linear-gradient(to right, #118efb, #0026a3);
+    position: relative; top: -15px;
+    margin-left: 180px;
+    cursor: pointer;
+    transition: 0.5s;
+}
+
+
+/* buscador */
+.buscador
+{
+    display: inline-block;
+    background-color: rgb(250, 250, 250);
+    border: 1px solid rgb(223, 223, 223);
+    outline: none;
+    width: 800px;
+    height: 40px;
+    border-radius: 20px;
+    margin-left: 5px;
+}
+
+.textbuscador
+{
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: rgb(105, 105, 105);
+    position: relative; top: -8px;
+    display: inline-block;
+    padding-right: 320px;
+}
+
+
+/* categorias */
+.contcategorias 
+{
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+}
+
+
+.Foryou
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 30px;
+    margin-top: 14px;
+    padding-left: 8px;
+    padding-right: 8px;
+    color: white;
+    background: url(recursos/Fondo_foryou.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap;    
+}
+
+.Foryou:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 30px;
+    margin-top: 14px;
+    padding-left: 8px;
+    padding-right: 8px;
+    color: white;
+    background: url(recursos/Fondo_foryou_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Follow
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_follow.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Follow:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_follow_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Lomejor
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_lomejor.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Lomejor:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_lomejor_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.dgradico
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_dgrafico.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.dgradico:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_dgrafico_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.fotografia
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_fotografía.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.fotografia:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_fotografía_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.ilustracion
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_ilustración.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.ilustracion:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_ilustración_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+ 
+.art3d
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_3dart.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.art3d:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_3dart_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.uxui
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_UXUI.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.uxui:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_UXUI_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.textctg2
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: white;
+    display: inline-block;
+    position: relative; top: -3px;
+    padding-right: 25px;
+}
+}
+
+
+
+/* 3er Punto de Ruptura-Tablet */
+
+@media screen and (max-width:1023px) and (min-width:820px) 
+{
+
+.pruebagrat 
+{
+    display: none;
+}
+.pruebagrat:hover
+{
+    display: none;
+
+
+}
+.botonencabezado1
+{
+    display: none;
+
+}
+.botonencabezado2
+{
+    display: none;
+
+}
+.botonencabezado2:hover
+{
+    display: none;
+}
+.botonencabezado3
+{
+    display: none;
+
+}
+.flecha
+{
+    display: none;
+}
+.iniciarsesion
+{
+    display: none;
+
+}
+.iniciarsesion:hover
+{
+    display: none;
+}
+.adobe
+{
+    display: none;
+}
+
+/* hamburger */
+
+.menucolapse 
+
+ {
+    display: inline-block;
+    position: relative;
+    left: -435px;
+}
+
+.logo
+{
+    width: 40px;
+    height: auto;
+    padding-left: 50px;
+    position: relative;
+    left: -340px;
+}
+
+
+/* buscador */
+.buscador
+{
+    display: inline-block;
+    background-color: rgb(250, 250, 250);
+    border: 1px solid rgb(223, 223, 223);
+    outline: none;
+    width: 650px;
+    height: 40px;
+    border-radius: 20px;
+    margin-left: 5px;
+}
+
+.textbuscador
+{
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    color: rgb(105, 105, 105);
+    position: relative; top: -8px;
+    display: inline-block;
+    padding-right: 170px;
+}
+
+
+/* categorias */
+.contcategorias 
+{
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+}
+
+
+.Foryou
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 30px;
+    margin-top: 14px;
+    padding-left: 8px;
+    padding-right: 8px;
+    color: white;
+    background: url(recursos/Fondo_foryou.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap;    
+}
+
+.Foryou:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 30px;
+    margin-top: 14px;
+    padding-left: 8px;
+    padding-right: 8px;
+    color: white;
+    background: url(recursos/Fondo_foryou_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Follow
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_follow.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Follow:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_follow_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Lomejor
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_lomejor.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Lomejor:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_lomejor_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.dgradico
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_dgrafico.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.dgradico:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_dgrafico_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.fotografia
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_fotografía.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.fotografia:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_fotografía_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.ilustracion
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_ilustración.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.ilustracion:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_ilustración_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+ 
+.art3d
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_3dart.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.art3d:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_3dart_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.uxui
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_UXUI.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.uxui:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_UXUI_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.textctg2
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: white;
+    display: inline-block;
+    position: relative; top: -3px;
+    padding-right: 25px;
+}
+
+/* footer */
+
+.contletras
+{
+    width: 100%;
+    display: inline-block;
+
+}
+
+.contletritas
+{
+    width: 220px;
+    height: 500px;
+    margin-left: 50px;
+    display: inline-block;
+
+}
+
+.titulofoot
+{
+    font-family: "Inter", sans-serif;
+    font-size: 22px;
+    font-weight: 600; 
+    color: white;
+}
+
+.textofoot
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 20px;  
+    color: white;
+}
+
+.textofoot:hover
+{
+    border-bottom: solid rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+}
+
+
+/* 4to Punto de Ruptura-celular */
+
+@media screen and (max-width:819px) and (min-width:412px) 
+{
+
+    
+.contencabezado
+{
+    width: 100%;
+    display: inline-block;
+    height: 45px;
+    background-color: rgb(255, 255, 255);
+    border-bottom: 1px solid rgb(219, 219, 219);
+    margin: 0;
+    padding-top: 10px;
+}
+
+
+
+/* hamburger */
+
+.menucolapse 
+
+ {
+    display: inline-block;
+    position: relative;
+    left: -210px;
+}
+
+.logo
+{
+    width: 40px;
+    height: auto;
+    padding-right: 10px;
+    position: relative;
+    left: -120px;
+    top: -2px;
+}
+
+.pruebagrat 
+{
+    font-family: "Roboto", sans-serif;
+    border: none;
+    color: white;
+    border-radius: 30px;
+    font-weight: 500;
+    font-size: 14px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    width: auto;
+    background: linear-gradient(to right, #4facfe, #0031d3);
+    position: relative; top: -15px;
+    margin-left: 20px;
+    cursor: default;
+    opacity: 0;
+    display: none;
+
+}
+
+
+.pruebagrat:hover
+{
+    cursor: default;
+    margin-left: 20px;
+    display: none;
+
+}
+
+.botonencabezado1
+{
+    cursor: default;
+    display: none;
+}
+
+.botonencabezado2
+{
+    cursor: default;
+    display: none;
+}
+
+.botonencabezado2:hover
+{
+    cursor: default;
+    display: none;
+
+}
+
+.botonencabezado3
+{
+    cursor: default;
+    display: none;
+}
+
+.flecha
+{
+    filter: opacity(0%);
+}
+
+.iniciarsesion
+{
+    display: none;
+    cursor: default;
+}
+
+.iniciarsesion:hover
+{
+    cursor: default;
+}
+
+.adobe
+{
+    display: none;
+}
+
+
+/* buscador */
+
+.contbuscador
+{
+    width: 100%;
+    display: inline-block;
+    height: auto;
+    white-space: nowrap;
+}
+
+.botonfiltro
+{
+    width: auto;
+    background: none;
+    border: none;
+    position: relative; top: -4px;
+    cursor: pointer;
+    transition: 0.5s;
+    overflow: hidden;
+    padding: 0;
+
+}
+
+.botonfiltro:hover
+{
+    width: auto;
+    background: none;
+    border: none;
+    position: relative; top: -4px;
+    cursor: pointer;
+    transition: 0.5s;
+    overflow: hidden;
+    filter: brightness(10%);
+    padding: 0;
+}
+
+.textfiltro
+{
+    display: none;
+}
+
+
+.buscador
+{
+    display: inline-block;
+    background-color: rgb(250, 250, 250);
+    border: 1px solid rgb(223, 223, 223);
+    outline: none;
+    width: 385px;
+    height: 40px;
+    border-radius: 20px;
+    white-space: nowrap;
+
+}
+
+
+.botonproy
+{
+
+    display: none;
+}
+
+
+.botonper
+{
+    display: none;
+}
+
+.botonper:hover
+{
+    display: none;
+}
+
+.botonmas
+{
+    display: none;
+}
+
+.botonmas:hover
+{
+    display: none;
+}
+
+.flechamas
+{
+    display: none;
+}
+
+.flechamas:hover
+{
+    display: none;
+}
+
+.botonorganizar
+{
+    display: none;
+}
+
+.botonorganizar:hover
+{
+    display: none;
+}
+
+.organizar
+{
+    display: none;
+}
+
+
+/* categorias */
+.contcategorias 
+{
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    overflow-y: hidden;
+    white-space: nowrap;
+    padding-bottom: 6px;
+    scrollbar-width: none;
+}
+
+
+.Foryou
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 30px;
+    margin-top: 14px;
+    padding-left: 8px;
+    padding-right: 8px;
+    color: white;
+    background: url(recursos/Fondo_foryou.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap;    
+}
+
+.Foryou:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 30px;
+    margin-top: 14px;
+    padding-left: 8px;
+    padding-right: 8px;
+    color: white;
+    background: url(recursos/Fondo_foryou_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Follow
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_follow.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Follow:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 20px;
+    color: white;
+    background: url(recursos/Fondo_follow_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Lomejor
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_lomejor.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.Lomejor:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_lomejor_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.dgradico
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_dgrafico.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.dgradico:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_dgrafico_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.fotografia
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_fotografía.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.fotografia:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_fotografía_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.ilustracion
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_ilustración.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.ilustracion:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_ilustración_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+ 
+.art3d
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_3dart.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.art3d:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_3dart_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.uxui
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_UXUI.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.uxui:hover
+{
+    width: auto;
+    height: 42px;
+    border-radius: 7px;
+    margin-left: 5px;
+    margin-top: 20px;
+    padding-left: 25px;
+    padding-right: 10px;
+    color: white;
+    background: url(recursos/Fondo_UXUI_activo.png);
+    display: inline-block;
+    cursor: pointer;
+    position: relative; top:-6px;
+    transition: 0.2s;
+    flex: 0 0 auto;         
+    white-space: nowrap; 
+}
+
+.textctg2
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: white;
+    display: inline-block;
+    position: relative; top: -3px;
+    padding-right: 25px;
+}
+
+/* footer */
+
+.contlogo
+{
+    width: 100%;
+
+}
+.contfooter
+{
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    margin-top: 50px;
+    text-align: center;
+    display: inline-block;
+
+}
+
+.contletras
+{
+    height: auto;
+    overflow: hidden;
+}
+
+.logbehanceblanco
+{
+    width: 230px;
+    margin-top: 30px;
+}
+
+
+.contletritas
+{
+    width: auto;
+    height: auto;
+    padding-top: 150px;
+    padding-bottom: -200px;
+    position: relative;
+    top: -100px;
+}
+
+.titulofoot
+{
+    font-family: "Inter", sans-serif;
+    font-size: 22px;
+    font-weight: 600; 
+    color: white;
+    position: relative;
+    top: -20px;
+}
+
+.textofoot
+{
+    font-family: "Roboto", sans-serif;
+    font-weight: 400;
+    font-size: 20px;  
+    color: white;
+}
+
+.textofoot:hover
+{
+    border-bottom: solid rgb(255, 255, 255);
+    cursor: pointer;
+}
+
+}
+
+
